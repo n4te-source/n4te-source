@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Nate 👋
+# Hey, I'm Nate
 
 **Designer who codes. Developer who designs.**
 
@@ -11,7 +11,7 @@ building things for the web — one project at a time.
 
 ---
 
-### 🧠 What I work with
+### What I work with
 
 **Frontend**
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -28,15 +28,15 @@ building things for the web — one project at a time.
 
 ---
 
-### 🚀 Currently
+### Currently
 
-- 🌱 Learning **React** and modern frontend frameworks
-- 🎨 Improving my UI/UX skills in **Figma**
-- 🔨 Building my portfolio from the ground up
+- Learning **React** and modern frontend frameworks
+- Improving my UI/UX skills in **Figma**
+- Building my portfolio from the ground up
 
 ---
 
-### 🎯 Goals
+### Goals
 
 - Ship projects that solve real problems
 - Land my first freelance clients
@@ -45,7 +45,7 @@ building things for the web — one project at a time.
 
 ---
 
-### 📌 Projects
+### Projects
 
 > Coming soon — currently building. Watch this space.
 
@@ -61,7 +61,7 @@ building things for the web — one project at a time.
 
 ### 📬 Contact
 
-**Email:** your@email.com
+**Email:** moseriugochukwu@gmail.com
 
 ---
 
