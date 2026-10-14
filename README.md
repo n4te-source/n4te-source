@@ -1,8 +1,8 @@
 # Projects
 
-C++ systems engineering
-real-time applications 
-XR
+- C++ systems engineering
+- real-time applications 
+- XR
 
 **My Current Focus:** Low-level systems, real-time performance, engine fundamentals.
 
