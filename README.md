@@ -7,8 +7,6 @@
 **My Current Focus:** Low-level systems, real-time performance, engine fundamentals.
 
 **Selected Work:**
-- [C++ Project 1] — description
-- [C++ Project 2] — description  
-- [C++ Project 3] — description
-
+- [telemetry-sim] — in production
+- [expense-tracker] — in production
 Previous Focus: HTML, React, web foundations,Micro SaaS
